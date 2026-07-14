@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>شيرباك — يصل معك | توصيل الشحنات مع المسافرين</title>
+  <meta name="description" content="شيرباك منصة تربط المسافرين بأصحاب الطلبات لتوصيل الشحنات بين المدن بأمان — جدة ⇄ القاهرة والمزيد قادم">
+  <meta name="theme-color" content="#0A1422">
+  <link rel="canonical" href="https://sherbak.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="شيرباك — SherBak">
+  <meta property="og:title" content="شيرباك — يصل معك | توصيل الشحنات مع المسافرين">
+  <meta property="og:description" content="منصة تربط المسافرين بأصحاب الطلبات لتوصيل الشحنات بين المدن بأمان — دفع محمي وتأكيد استلام برمز OTP.">
+  <meta property="og:url" content="https://sherbak.com/">
+  <meta property="og:image" content="https://sherbak.com/img/sherbak-logo.png">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="شيرباك — يصل معك">
+  <meta name="twitter:description" content="حقيبتك فرصة دخل، شحنتك تصل أسرع. جدة ⇄ القاهرة والمزيد قادم.">
+  <meta name="twitter:image" content="https://sherbak.com/img/sherbak-logo.png">
+
+  <link rel="icon" type="image/png" href="img/sherbak-icon.png">
+
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="vendor/font-awesome/css/all.min.css">
+  <link rel="stylesheet" href="css/slick.css">
+  <link rel="stylesheet" href="css/landing.css?v=4">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "شيرباك",
+        "alternateName": "SherBak",
+        "url": "https://sherbak.com/",
+        "logo": "https://sherbak.com/img/sherbak-icon.png",
+        "email": "support@sherbak.com",
+        "slogan": "شيرباك · يصل معك"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "شيرباك — SherBak",
+        "operatingSystem": "iOS, Android",
+        "applicationCategory": "TravelApplication",
+        "description": "منصة تقنية وسيطة تربط المسافرين بأصحاب الطلبات لتوصيل الأغراض بين المدن."
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="page-loading" id="page_loading" aria-hidden="true"><img src="img/sherbak-icon.png" alt=""></div>
+  <template id="__bundler_thumbnail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+      <rect width="100" height="100" fill="#0A1422"></rect>
+      <circle cx="35" cy="58" r="5" fill="#35C4B5"></circle>
+      <circle cx="65" cy="58" r="5" fill="#6FB1DC"></circle>
+      <path d="M 35 58 Q 50 34 65 58" fill="none" stroke="#F6F4EE" stroke-width="2" stroke-dasharray="3 3"></path>
+      <text x="50" y="78" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#F6F4EE">SherBak</text>
+    </svg>
+  </template>
+
+  <div class="scroll-progress"></div>
+
+  <!-- ============ Navbar ============ -->
+  <nav class="navbar-sherbak" id="top">
+    <div class="container">
+      <div class="nav-inner">
+        <a class="brand" href="#top" aria-label="SherBak">
+          <img class="brand-full" src="img/sherbak-logo-darkbg-r.png" alt="شيرباك — SherBak">
+        </a>
+
+        <div class="nav-links">
+          <a href="#story"><span class="L ar">القصة</span><span class="L en">The story</span></a>
+          <a href="#how"><span class="L ar">كيف يعمل</span><span class="L en">How it works</span></a>
+          <a href="#gallery"><span class="L ar">التطبيق</span><span class="L en">The app</span></a>
+          <a href="#trust"><span class="L ar">الأمان</span><span class="L en">Safety</span></a>
+          <a href="#faq"><span class="L ar">الأسئلة الشائعة</span><span class="L en">FAQ</span></a>
+        </div>
+
+        <div class="nav-actions">
+          <button type="button" class="lang-toggle" data-lang-toggle><span class="L ar">EN</span><span class="L en">عربي</span></button>
+          <a class="btn-download" href="#download">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <span class="L ar">حمل التطبيق</span><span class="L en">Get the app</span>
+          </a>
+          <button type="button" class="nav-burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ Hero ============ -->
+  <header class="hero" data-screen-label="Hero">
+    <span class="hero-glow g1"></span>
+    <span class="hero-glow g2"></span>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="reveal in">
+          <div class="route-arc">
+            <svg viewBox="0 0 600 190" width="100%" aria-hidden="true">
+              <path class="arc-path" id="arcPath" d="M 40 160 Q 300 10 560 160"></path>
+              <g class="arc-plane">
+                <g>
+                  <path d="M 0 -7 L 3 -1 L 14 1 L 3 3 L 0 9 L -2 3 L -8 4 L -4 0 L -8 -3 L -2 -1 Z">
+                    <animateTransform attributeName="transform" type="scale"
+                      values="1 1;-1 1" keyTimes="0;0.5" calcMode="discrete"
+                      dur="10s" repeatCount="indefinite"></animateTransform>
+                  </path>
+                </g>
+                <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"
+                  keyPoints="0;1;0" keyTimes="0;0.5;1"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1">
+                  <mpath href="#arcPath"></mpath>
+                </animateMotion>
+              </g>
+            </svg>
+            <span class="arc-city start">
+              <span class="dot"></span>
+              <strong><span class="L ar">جدة</span><span class="L en">Jeddah</span></strong>
+              <span>JED</span>
+            </span>
+            <span class="arc-city end">
+              <span class="dot"></span>
+              <strong><span class="L ar">القاهرة</span><span class="L en">Cairo</span></strong>
+              <span>CAI</span>
+            </span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="hero-rotator" id="hero_rotator"></span>
+          </h1>
+          <p class="hero-sub">
+            <span class="L ar">شيرباك يربط المسافرين بأصحاب الطلبات لتوصيل الأغراض بين المدن — بدفع محمي، وتوثيق هوية، وتأكيد استلام برمز OTP.</span>
+            <span class="L en">SherBak connects travelers with senders to move parcels between cities — protected payments, verified identities, OTP-confirmed delivery.</span>
+          </p>
+          <div class="store-badges">
+            <a class="store-badge" href="#" data-store-soon>
+              <i class="fa-brands fa-apple"></i>
+              <span class="sb-text">
+                <span class="sb-small"><span class="L ar">تنزيل من</span><span class="L en">Download on the</span></span>
+                <span class="sb-big">App Store</span>
+              </span>
+            </a>
+            <a class="store-badge" href="#" data-store-soon>
+              <i class="fa-brands fa-google-play"></i>
+              <span class="sb-text">
+                <span class="sb-small"><span class="L ar">احصل عليه من</span><span class="L en">Get it on</span></span>
+                <span class="sb-big">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-phone reveal in" style="--d: 150ms;">
+          <img class="phone-img" src="img/screens/11-home.png" alt="الشاشة الرئيسية لتطبيق شيرباك">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Ticker ============ -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker">
+      <span class="L ar">
+        تسافر؟ اربح <i class="fa-solid fa-circle"></i>
+        ترسل؟ وصل <i class="fa-solid fa-circle"></i>
+        جدة ⇄ القاهرة <i class="fa-solid fa-circle"></i>
+        دفع محمي <i class="fa-solid fa-circle"></i>
+        تأكيد بـ OTP <i class="fa-solid fa-circle"></i>
+        تسافر؟ اربح <i class="fa-solid fa-circle"></i>
+        ترسل؟ وصل <i class="fa-solid fa-circle"></i>
+        جدة ⇄ القاهرة <i class="fa-solid fa-circle"></i>
+        دفع محمي <i class="fa-solid fa-circle"></i>
+        تأكيد بـ OTP <i class="fa-solid fa-circle"></i>
+      </span>
+      <span class="L en">
+        Traveling? Earn <i class="fa-solid fa-circle"></i>
+        Sending? Deliver <i class="fa-solid fa-circle"></i>
+        Jeddah ⇄ Cairo <i class="fa-solid fa-circle"></i>
+        Protected payments <i class="fa-solid fa-circle"></i>
+        OTP confirmation <i class="fa-solid fa-circle"></i>
+        Traveling? Earn <i class="fa-solid fa-circle"></i>
+        Sending? Deliver <i class="fa-solid fa-circle"></i>
+        Jeddah ⇄ Cairo <i class="fa-solid fa-circle"></i>
+        Protected payments <i class="fa-solid fa-circle"></i>
+        OTP confirmation <i class="fa-solid fa-circle"></i>
+      </span>
+    </div>
+  </div>
+
+  <!-- ============ Story ============ -->
+  <section id="story" data-screen-label="Story">
+    <div class="container">
+      <div class="chapter">
+        <div class="reveal">
+          <span class="kicker"><span class="L ar">القصة</span><span class="L en">The story</span></span>
+          <h2><span class="L ar">كل يوم آلاف الحقائب تسافر <span class="accent">نصف فارغة</span></span><span class="L en">Every day, thousands of bags fly <span class="accent">half empty</span></span></h2>
+          <p><span class="L ar">وفي الاتجاه الآخر، أشخاص ينتظرون أغراضا عالقة في شحن بطيء ومكلف. شيرباك ولد من هذه الملاحظة البسيطة: المساحة موجودة، والحاجة موجودة — ينقصها الرابط الآمن.</span><span class="L en">Meanwhile, people wait on parcels stuck in slow, expensive shipping. SherBak was born from a simple observation: the space exists, the need exists — what's missing is a safe link.</span></p>
+        </div>
+        <div class="chapter-media reveal" style="--d: 120ms;">
+          <div class="tile">
+            <span class="chapter-tag"><span class="L ar">رحلاتك</span><span class="L en">Your trips</span></span>
+            <img loading="lazy" src="img/screens/16-add-trip.png" alt="إضافة رحلة">
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter flip">
+        <div class="reveal">
+          <span class="kicker"><span class="L ar">الفكرة</span><span class="L en">The idea</span></span>
+          <h2><span class="L ar">منصة تطابق بين <span class="accent">رحلة</span> و<span class="accent">طلب</span></span><span class="L en">A platform matching <span class="accent">a trip</span> with <span class="accent">a request</span></span></h2>
+          <p><span class="L ar">المسافر ينشر رحلته والمساحة المتاحة، وصاحب الطلب ينشر شحنته. يتفقان على السعر داخل محادثة التطبيق، ويبقى المبلغ محفوظا في محفظة الضمان حتى يكتمل التسليم.</span><span class="L en">Travelers post their trip and spare space; senders post their parcel. They agree on a price in-app, and funds stay in escrow until delivery completes.</span></p>
+        </div>
+        <div class="chapter-media reveal" style="--d: 120ms;">
+          <div class="tile">
+            <span class="chapter-tag"><span class="L ar">المطابقة</span><span class="L en">Matching</span></span>
+            <img loading="lazy" src="img/screens/18-browse-trips.png" alt="تصفح الرحلات">
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter">
+        <div class="reveal">
+          <span class="kicker"><span class="L ar">النتيجة</span><span class="L en">The result</span></span>
+          <h2><span class="L ar">تسليم أسرع، دخل إضافي، <span class="accent">وثقة في كل خطوة</span></span><span class="L en">Faster delivery, extra income, <span class="accent">trust at every step</span></span></h2>
+          <p><span class="L ar">الشحنة تصل خلال أيام لا أسابيع، والمسافر يغطي جزءا من تكلفة رحلته. وعند اللقاء، رمز OTP واحد يوثق التسليم ويحرر المبلغ فورا.</span><span class="L en">Parcels arrive in days, not weeks, and travelers offset their trip costs. At hand-off, one OTP code confirms delivery and releases the funds instantly.</span></p>
+        </div>
+        <div class="chapter-media reveal" style="--d: 120ms;">
+          <div class="tile">
+            <span class="chapter-tag"><span class="L ar">التسليم</span><span class="L en">Delivery</span></span>
+            <img loading="lazy" src="img/screens/27-otp-delivery.png" alt="تأكيد التسليم برمز OTP">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Steps ============ -->
+  <section id="how" class="steps-section section-sheet" data-screen-label="How it works">
+    <div class="container">
+      <div class="reveal" style="margin-bottom: 3.5rem;">
+        <span class="kicker"><span class="L ar">كيف يعمل</span><span class="L en">How it works</span></span>
+        <h2 class="display-title"><span class="L ar">من النشر إلى التسليم</span><span class="L en">From posting to hand-off</span></h2>
+      </div>
+
+      <div class="steps-rail reveal">
+        <div class="rail-step">
+          <i class="fa-solid fa-plus"></i>
+          <h3><span class="L ar">انشر طلبك أو رحلتك</span><span class="L en">Post a request or trip</span></h3>
+          <p><span class="L ar">تفاصيل الشحنة، أو رحلتك القادمة والمساحة المتاحة.</span><span class="L en">Parcel details, or your upcoming trip and spare space.</span></p>
+        </div>
+        <div class="rail-step">
+          <i class="fa-solid fa-handshake"></i>
+          <h3><span class="L ar">طابق وتواصل</span><span class="L en">Match and chat</span></h3>
+          <p><span class="L ar">تصفح واتفق على السعر داخل محادثة التطبيق.</span><span class="L en">Browse and agree on a price in the in-app chat.</span></p>
+        </div>
+        <div class="rail-step">
+          <i class="fa-solid fa-lock"></i>
+          <h3><span class="L ar">ادفع بأمان</span><span class="L en">Pay securely</span></h3>
+          <p><span class="L ar">المبلغ محفوظ في محفظة الضمان حتى اكتمال التسليم.</span><span class="L en">Funds held in escrow until delivery completes.</span></p>
+        </div>
+        <div class="rail-step">
+          <i class="fa-solid fa-circle-check"></i>
+          <h3><span class="L ar">استلم وأكد بـ OTP</span><span class="L en">Receive, confirm via OTP</span></h3>
+          <p><span class="L ar">رمز التحقق يوثق التسليم ويحرر المبلغ للمسافر.</span><span class="L en">The code confirms delivery and releases funds to the traveler.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Numbers ============ -->
+  <section class="numbers-section" data-screen-label="Numbers">
+    <div class="container">
+      <div class="numbers-grid reveal">
+        <div>
+          <span class="num-value" data-count="1,200+">1,200+</span>
+          <span class="num-label"><span class="L ar">مستخدم مسجل</span><span class="L en">Registered users</span></span>
+        </div>
+        <div>
+          <span class="num-value" data-count="350+">350+</span>
+          <span class="num-label"><span class="L ar">رحلة منشورة</span><span class="L en">Trips posted</span></span>
+        </div>
+        <div>
+          <span class="num-value" data-count="900+">900+</span>
+          <span class="num-label"><span class="L ar">شحنة سلمت بنجاح</span><span class="L en">Parcels delivered</span></span>
+        </div>
+        <div>
+          <span class="num-value" data-count="4.8">4.8</span>
+          <span class="num-label"><span class="L ar">متوسط التقييم</span><span class="L en">Average rating</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Gallery ============ -->
+  <section id="gallery" class="gallery-section section-sheet" data-screen-label="App gallery">
+    <div class="container">
+      <div class="reveal" style="margin-bottom: 2.5rem;">
+        <span class="kicker"><span class="L ar">من داخل التطبيق</span><span class="L en">Inside the app</span></span>
+        <h2 class="display-title"><span class="L ar">جولة سريعة في <span class="sher-w">شير</span><span class="bak-w">باك</span></span><span class="L en">A quick tour of <span class="sher-w">Sher</span><span class="bak-w">Bak</span></span></h2>
+      </div>
+
+      <div class="gallery-track reveal" id="gallery_slider">
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/12-home-trip.png" alt="الشاشة الرئيسية — رحلة نشطة">
+          <figcaption><span class="L ar">الرئيسية — رحلتك النشطة</span><span class="L en">Home — your active trip</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/18-browse-trips.png" alt="تصفح الرحلات">
+          <figcaption><span class="L ar">تصفح الرحلات المتاحة</span><span class="L en">Browse available trips</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/21-order-details.png" alt="تفاصيل الطلب">
+          <figcaption><span class="L ar">تفاصيل الطلب</span><span class="L en">Request details</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/23-chat.png" alt="المحادثة">
+          <figcaption><span class="L ar">المحادثة والاتفاق</span><span class="L en">Chat &amp; agreement</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/25-payment.png" alt="الدفع">
+          <figcaption><span class="L ar">الدفع الآمن</span><span class="L en">Secure payment</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/26-tracking.png" alt="التتبع">
+          <figcaption><span class="L ar">تتبع الشحنة</span><span class="L en">Parcel tracking</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/27-otp-delivery.png" alt="تأكيد التسليم">
+          <figcaption><span class="L ar">تأكيد التسليم بـ OTP</span><span class="L en">OTP delivery confirmation</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img loading="lazy" src="img/screens/36-wallet.png" alt="المحفظة">
+          <figcaption><span class="L ar">المحفظة والأرباح</span><span class="L en">Wallet &amp; earnings</span></figcaption>
+        </figure>
+      </div>
+      <div class="gallery-nav reveal">
+        <button type="button" class="gallery-btn" data-gallery-dir="-1" aria-label="السابق"><i class="fa-solid fa-chevron-right"></i></button>
+        <button type="button" class="gallery-btn" data-gallery-dir="1" aria-label="التالي"><i class="fa-solid fa-chevron-left"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Trust ============ -->
+  <section id="trust" class="trust-section" data-screen-label="Trust and safety">
+    <div class="container">
+      <div class="reveal" style="margin-bottom: 3rem;">
+        <span class="kicker"><span class="L ar">الثقة والأمان</span><span class="L en">Trust &amp; safety</span></span>
+        <h2 class="display-title"><span class="L ar">مصمم ليكون آمن من البداية</span><span class="L en">Built safe from the ground up</span></h2>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-card reveal">
+          <i class="fa-solid fa-vault"></i>
+          <h3><span class="L ar">محفظة ضمان</span><span class="L en">Escrow wallet</span></h3>
+          <p><span class="L ar">المبلغ يحجز عند الاتفاق ولا يحرر إلا بعد تأكيد الاستلام.</span><span class="L en">Funds are held at agreement and released only after confirmed receipt.</span></p>
+        </div>
+        <div class="trust-card reveal" style="--d: 90ms;">
+          <i class="fa-solid fa-key"></i>
+          <h3><span class="L ar">تأكيد التسليم بـ OTP</span><span class="L en">OTP confirmation</span></h3>
+          <p><span class="L ar">لا يكتمل التسليم إلا برمز تحقق يملكه المستلم وحده.</span><span class="L en">Delivery completes only with a code held by the receiver alone.</span></p>
+        </div>
+        <div class="trust-card reveal" style="--d: 180ms;">
+          <i class="fa-solid fa-id-card"></i>
+          <h3><span class="L ar">توثيق الهوية</span><span class="L en">Identity verification</span></h3>
+          <p><span class="L ar">يتم التحقق من هوية المستخدمين وفق متطلبات المنصة.</span><span class="L en">Users are identity-verified per platform requirements.</span></p>
+        </div>
+        <div class="trust-card reveal" style="--d: 270ms;">
+          <i class="fa-solid fa-percent"></i>
+          <h3><span class="L ar">عمولة واضحة 10٪</span><span class="L en">Transparent 10% fee</span></h3>
+          <p><span class="L ar">عمولة ثابتة تظهر بوضوح قبل إتمام أي اتفاق.</span><span class="L en">A flat fee, shown clearly before any agreement.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="faq-section section-sheet" data-screen-label="FAQ">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: 3rem;">
+        <h2 class="display-title"><span class="L ar">كل ما تريد معرفته عن <span class="sher-w">شير</span><span class="bak-w">باك</span></span><span class="L en">Everything you want to know about <span class="sher-w">Sher</span><span class="bak-w">Bak</span></span></h2>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">ما هو شيرباك؟</span><span class="L en">What is SherBak?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">منصة تقنية وسيطة تربط بين المسافرين وأصحاب الطلبات بطريقة سهلة وآمنة.</span><span class="L en">A technology platform that connects travelers with people who need items delivered, simply and safely.</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">هل شيرباك شركة شحن؟</span><span class="L en">Is SherBak a shipping company?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">لا، شيرباك منصة تقنية وسيطة تربط بين المستخدمين ولا تقوم بالشحن أو الشراء نيابة عنهم.</span><span class="L en">No — SherBak is an intermediary platform connecting users. It does not ship or shop on their behalf.</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">كيف يتم الدفع؟</span><span class="L en">How does payment work?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">يتم الدفع إلكترونيا داخل التطبيق عبر وسائل الدفع المتاحة، ويبقى المبلغ محفوظا حتى تأكيد الاستلام.</span><span class="L en">Payment is made electronically in the app; funds are held until receipt is confirmed.</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">هل توجد عمولة؟</span><span class="L en">Is there a fee?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">نعم، عمولة منصة بنسبة 10٪ تظهر قيمتها بوضوح قبل إتمام الاتفاق.</span><span class="L en">Yes — a 10% platform fee, shown clearly before you complete the agreement.</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">هل توجد أغراض ممنوعة؟</span><span class="L en">Are some items prohibited?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">نعم، يمنع نقل أي أغراض مخالفة للأنظمة أو سياسات المنصة.</span><span class="L en">Yes — items that violate regulations or platform policies are prohibited.</span></p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false"><span><span class="L ar">كيف أبدأ؟</span><span class="L en">How do I start?</span></span><span class="faq-chev"><i class="fa-solid fa-chevron-down"></i></span></button>
+          <div class="faq-a"><p><span class="L ar">أنشئ حسابا، ثم أضف رحلة أو طلبا وابدأ باستخدام شيرباك.</span><span class="L en">Create an account, then post a trip or a request and you're on your way.</span></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Download CTA ============ -->
+  <section id="download" class="cta-section" data-screen-label="Download CTA">
+    <div class="container">
+      <div class="cta-band reveal">
+        <img loading="lazy" class="cta-icon" src="img/sherbak-icon.png" alt="أيقونة شيرباك">
+        <h2><span class="L ar">شيرباك · يصل معك</span><span class="L en">SherBak · Arrives with you</span></h2>
+        <p><span class="L ar">حمل التطبيق الآن وانضم إلى مجتمع يوصل الأغراض بين جدة والقاهرة والمزيد قادم كل يوم.</span><span class="L en">Download the app and join a community moving parcels between Jeddah and Cairo — with more on the way.</span></p>
+        <div class="store-badges">
+          <a class="store-badge" href="#" data-store-soon>
+            <i class="fa-brands fa-apple"></i>
+            <span class="sb-text">
+              <span class="sb-small"><span class="L ar">تنزيل من</span><span class="L en">Download on the</span></span>
+              <span class="sb-big">App Store</span>
+            </span>
+          </a>
+          <a class="store-badge" href="#" data-store-soon>
+            <i class="fa-brands fa-google-play"></i>
+            <span class="sb-text">
+              <span class="sb-small"><span class="L ar">احصل عليه من</span><span class="L en">Get it on</span></span>
+              <span class="sb-big">Google Play</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer" data-screen-label="Footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-5 mb-lg-0 footer-brand">
+          <img loading="lazy" src="img/sherbak-logo-darkbg-r.png" alt="شعار شيرباك">
+          <p><span class="L ar">منصة تقنية وسيطة تربط المسافرين بأصحاب الطلبات لتوصيل الأغراض بين المدن بأمان وسهولة.</span><span class="L en">A technology platform connecting travelers with senders to move parcels between cities, safely and simply.</span></p>
+          <div class="social-row">
+            <a href="https://x.com/sherbakapp" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://www.instagram.com/sherbakapp" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@sherbakapp" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.snapchat.com/add/sherbakapp" target="_blank" rel="noopener" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-5 mb-lg-0">
+          <h4><span class="L ar">روابط سريعة</span><span class="L en">Quick links</span></h4>
+          <ul class="footer-links">
+            <li><a href="#story"><span class="L ar">القصة</span><span class="L en">The story</span></a></li>
+            <li><a href="#how"><span class="L ar">كيف يعمل</span><span class="L en">How it works</span></a></li>
+            <li><a href="#trust"><span class="L ar">الثقة والأمان</span><span class="L en">Trust &amp; safety</span></a></li>
+            <li><a href="#faq"><span class="L ar">الأسئلة الشائعة</span><span class="L en">FAQ</span></a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
+          <h4><span class="L ar">قانوني</span><span class="L en">Legal</span></h4>
+          <ul class="footer-links">
+            <li><a href="terms.html"><span class="L ar">الشروط والأحكام</span><span class="L en">Terms &amp; conditions</span></a></li>
+            <li><a href="privacy.html"><span class="L ar">سياسة الخصوصية</span><span class="L en">Privacy policy</span></a></li>
+            <li><a href="terms.html"><span class="L ar">الأغراض الممنوعة</span><span class="L en">Prohibited items</span></a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h4><span class="L ar">تواصل معنا</span><span class="L en">Contact us</span></h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <a href="https://wa.me/966535222822">+966 53 522 2822</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <a href="mailto:support@sherbak.com">support@sherbak.com</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span><span class="L ar">© 2026 شيرباك. جميع الحقوق محفوظة.</span><span class="L en">© 2026 SherBak. All rights reserved.</span></span>
+        <span><span class="L ar">تطوير وتنفيذ</span><span class="L en">Developed by</span> <a href="https://highestweb.com" target="_blank" rel="noopener">HighestWeb</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="soon-modal" id="soon_modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="soon-backdrop" data-soon-close></div>
+    <div class="soon-box">
+      <img src="img/sherbak-icon.png" alt="شيرباك">
+      <h3><span class="L ar">قريبا على المتاجر</span><span class="L en">Coming soon to app stores</span></h3>
+      <p><span class="L ar">تطبيق شيرباك في مراحله الأخيرة قبل الإطلاق على App Store و Google Play. ترقبونا!</span><span class="L en">SherBak is in its final steps before launching on the App Store and Google Play. Stay tuned!</span></p>
+      <button type="button" class="soon-close" data-soon-close><span class="L ar">حسنا</span><span class="L en">OK</span></button>
+    </div>
+  </div>
+
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="js/slick.min.js"></script>
+  <script src="js/landing.js?v=4"></script>
+</body>
+</html>
